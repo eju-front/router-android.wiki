@@ -1,6 +1,6 @@
 # 设计框架
 
-![router](/router-android/readme/router.jpg)
+![router](https://raw.githubusercontent.com/eju-front/router-android/master/readme/router.jpg)
 
 ##### ViewMap：
 
